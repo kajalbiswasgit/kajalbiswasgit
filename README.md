@@ -1,22 +1,21 @@
 <div align="center">
 
 <a href="https://kajalbiswasgit.github.io/">
-  <img src="https://kajalbiswasgit.github.io/assets/profile.jpg" width="160" style="border-radius:50%" alt="Kajal Biswas" />
+  <img src="./portfolio-preview.jpg" width="100%" alt="Kajal Biswas portfolio: click to open the live site" />
 </a>
+
+<sub>👆 Click the banner to open my live portfolio</sub>
+
+<br/><br/>
+
+<a href="https://kajalbiswasgit.github.io/"><img src="https://img.shields.io/badge/Portfolio-Visit_Live_Site-e10600?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio" /></a>
+<a href="https://kajalbiswasgit.github.io/assets/Kajal_Biswas_Resume.pdf"><img src="https://img.shields.io/badge/Resume-Download-222222?style=for-the-badge&logo=googledocs&logoColor=white" alt="Resume" /></a>
+<a href="https://www.linkedin.com/in/kajal-biswas-323822205"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+<a href="mailto:Kajalbiswascse@gmail.com"><img src="https://img.shields.io/badge/Email-Contact_Me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 # Hi, I'm Kajal Biswas 👋
 
 ### QA Engineer · SDET · Manual, Automation & API Testing
-
-<a href="https://kajalbiswasgit.github.io/">
-  <img src="https://img.shields.io/badge/🌐_VIEW_MY_PORTFOLIO-e10600?style=for-the-badge&logoColor=white" height="40" alt="View my portfolio" />
-</a>
-
-<br/><br/>
-
-<a href="https://kajalbiswasgit.github.io/assets/Kajal_Biswas_Resume.pdf"><img src="https://img.shields.io/badge/Resume-Download-111111?style=flat-square&logo=adobeacrobatreader&logoColor=white" /></a>
-<a href="https://www.linkedin.com/in/kajal-biswas-323822205"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" /></a>
-<a href="mailto:Kajalbiswascse@gmail.com"><img src="https://img.shields.io/badge/Email-Kajalbiswascse@gmail.com-e10600?style=flat-square&logo=gmail&logoColor=white" /></a>
 
 </div>
 
